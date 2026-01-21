@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="testcase.TC3_CreateEditDeleteLeave"/>
+      <class name="testcase.TC4_CreateEditDeleteUser"/>
+      <class name="testcase.TC1_CreateEditDeleteCustomer"/>
+      <class name="testcase.TC2_CreateEditDeleteWork"/>
+      <class name="basetest.BaseTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

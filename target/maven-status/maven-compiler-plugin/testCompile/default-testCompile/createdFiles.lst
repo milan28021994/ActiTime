@@ -1,0 +1,6 @@
+basetest\BaseTest.class
+testcase\TC1_CreateEditDeleteCustomer.class
+listeners\Screenshot.class
+testcase\TC3_CreateEditDeleteLeave.class
+testcase\TC4_CreateEditDeleteUser.class
+testcase\TC2_CreateEditDeleteWork.class

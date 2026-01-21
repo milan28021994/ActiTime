@@ -1,0 +1,16 @@
+pages\ListManagementPage2.class
+pages\CreateLeaveType2.class
+pages\DeleteWorkType.class
+autoconstant\AutoConstant.class
+pages\EditLeaveType.class
+pages\HomePage2.class
+pages\AddUser2.class
+pages\TaskPage2.class
+pages\CustomerPage2.class
+pages\CreateWorkType2.class
+pages\User2.class
+pages\EditWorkType.class
+testdata\ExcelLibrary.class
+basepage\BasePage.class
+pages\CustomerDetails.class
+pages\Login.class

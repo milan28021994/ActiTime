@@ -1,0 +1,426 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="16" passed="12" failed="1" skipped="3">
+  <reporter-output>
+    <line>
+      <![CDATA[titles are matching]]>
+    </line>
+    <line>
+      <![CDATA[titles are matching]]>
+    </line>
+    <line>
+      <![CDATA[titles are matching]]>
+    </line>
+    <line>
+      <![CDATA[titles are matching]]>
+    </line>
+    <line>
+      <![CDATA[titles are matching]]>
+    </line>
+    <line>
+      <![CDATA[titles are matching]]>
+    </line>
+    <line>
+      <![CDATA[titles are matching]]>
+    </line>
+    <line>
+      <![CDATA[titles are matching]]>
+    </line>
+    <line>
+      <![CDATA[titles are matching]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-01-21T00:17:53 IST" name="Suite" finished-at="2026-01-21T00:20:57 IST" duration-ms="183613">
+    <groups>
+    </groups>
+    <test started-at="2026-01-21T00:17:53 IST" name="Test" finished-at="2026-01-21T00:20:57 IST" duration-ms="183613">
+      <class name="testcase.TC4_CreateEditDeleteUser">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testcase.TC4_CreateEditDeleteUser@67c27493]" started-at="2026-01-21T00:18:33 IST" name="setup" finished-at="2026-01-21T00:18:39 IST" duration-ms="5418" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[titles are matching]]>
+            </line>
+            <line>
+              <![CDATA[titles are matching]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="objectInitialization()[pri:0, instance:testcase.TC4_CreateEditDeleteUser@67c27493]" started-at="2026-01-21T00:18:39 IST" name="objectInitialization" finished-at="2026-01-21T00:18:39 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectInitialization -->
+        <test-method signature="CreateUser()[pri:0, instance:testcase.TC4_CreateEditDeleteUser@67c27493]" started-at="2026-01-21T00:18:39 IST" name="CreateUser" finished-at="2026-01-21T00:18:52 IST" duration-ms="13263" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CreateUser -->
+        <test-method is-config="true" signature="objectInitialization()[pri:0, instance:testcase.TC4_CreateEditDeleteUser@67c27493]" started-at="2026-01-21T00:18:52 IST" name="objectInitialization" finished-at="2026-01-21T00:18:52 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectInitialization -->
+        <test-method signature="EditUser()[pri:0, instance:testcase.TC4_CreateEditDeleteUser@67c27493]" started-at="2026-01-21T00:18:52 IST" name="EditUser" finished-at="2026-01-21T00:18:57 IST" depends-on-methods="testcase.TC4_CreateEditDeleteUser.CreateUser" duration-ms="5276" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EditUser -->
+        <test-method is-config="true" signature="objectInitialization()[pri:0, instance:testcase.TC4_CreateEditDeleteUser@67c27493]" started-at="2026-01-21T00:18:57 IST" name="objectInitialization" finished-at="2026-01-21T00:18:57 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectInitialization -->
+        <test-method signature="DeleteUser()[pri:0, instance:testcase.TC4_CreateEditDeleteUser@67c27493]" started-at="2026-01-21T00:18:57 IST" name="DeleteUser" finished-at="2026-01-21T00:19:03 IST" depends-on-methods="testcase.TC4_CreateEditDeleteUser.EditUser" duration-ms="6302" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DeleteUser -->
+        <test-method is-config="true" signature="objectInitialization()[pri:0, instance:testcase.TC4_CreateEditDeleteUser@67c27493]" started-at="2026-01-21T00:19:03 IST" name="objectInitialization" finished-at="2026-01-21T00:19:03 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectInitialization -->
+        <test-method signature="LogOut()[pri:0, instance:testcase.TC4_CreateEditDeleteUser@67c27493]" started-at="2026-01-21T00:19:03 IST" name="LogOut" finished-at="2026-01-21T00:19:05 IST" depends-on-methods="testcase.TC4_CreateEditDeleteUser.DeleteUser" duration-ms="1227" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LogOut -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcase.TC4_CreateEditDeleteUser@67c27493]" started-at="2026-01-21T00:19:05 IST" name="tearDown" finished-at="2026-01-21T00:19:05 IST" duration-ms="333" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcase.TC4_CreateEditDeleteUser -->
+      <class name="testcase.TC2_CreateEditDeleteWork">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testcase.TC2_CreateEditDeleteWork@72967906]" started-at="2026-01-21T00:19:38 IST" name="setup" finished-at="2026-01-21T00:20:19 IST" duration-ms="41345" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[titles are matching]]>
+            </line>
+            <line>
+              <![CDATA[titles are matching]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="objectInitialization()[pri:0, instance:testcase.TC2_CreateEditDeleteWork@72967906]" started-at="2026-01-21T00:20:19 IST" name="objectInitialization" finished-at="2026-01-21T00:20:19 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectInitialization -->
+        <test-method signature="CreateWork()[pri:0, instance:testcase.TC2_CreateEditDeleteWork@72967906]" started-at="2026-01-21T00:20:19 IST" name="CreateWork" finished-at="2026-01-21T00:20:56 IST" duration-ms="37596" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //span[text()='List Management']' (tried for 30 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //span[text()='List Management']' (tried for 30 second(s) with 500 milliseconds interval)
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+at basepage.BasePage.waitElementVisibility(BasePage.java:435)
+at pages.HomePage2.ListElementClick(HomePage2.java:76)
+at testcase.TC2_CreateEditDeleteWork.CreateWork(TC2_CreateEditDeleteWork.java:36)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[text()='List Management']"}
+  (Session info: chrome=143.0.7499.193)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1571f738108ba8ae8acdbd7bf60e918a, findElement {using=xpath, value=//span[text()='List Management']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\RAKESH~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53475}, goog:processID: 11188, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53475/devtoo..., se:cdpVersion: 143.0.7499.193, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1571f738108ba8ae8acdbd7bf60e918a
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:561)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:166)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:384)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:378)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy12.isDisplayed(Unknown Source)
+at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:308)
+at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:294)
+at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:291)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+... 33 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CreateWork -->
+        <test-method signature="EditWork()[pri:0, instance:testcase.TC2_CreateEditDeleteWork@72967906]" started-at="2026-01-21T00:20:56 IST" name="EditWork" finished-at="2026-01-21T00:20:56 IST" depends-on-methods="testcase.TC2_CreateEditDeleteWork.CreateWork" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method testcase.TC2_CreateEditDeleteWork.EditWork() on instance testcase.TC2_CreateEditDeleteWork@72967906 depends on not successfully finished methods 
+[testcase.TC2_CreateEditDeleteWork.CreateWork() on instance testcase.TC2_CreateEditDeleteWork@72967906]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method testcase.TC2_CreateEditDeleteWork.EditWork() on instance testcase.TC2_CreateEditDeleteWork@72967906 depends on not successfully finished methods 
+[testcase.TC2_CreateEditDeleteWork.CreateWork() on instance testcase.TC2_CreateEditDeleteWork@72967906]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EditWork -->
+        <test-method signature="DeleteWork()[pri:0, instance:testcase.TC2_CreateEditDeleteWork@72967906]" started-at="2026-01-21T00:20:56 IST" name="DeleteWork" finished-at="2026-01-21T00:20:56 IST" depends-on-methods="testcase.TC2_CreateEditDeleteWork.EditWork" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method testcase.TC2_CreateEditDeleteWork.DeleteWork() on instance testcase.TC2_CreateEditDeleteWork@72967906 depends on not successfully finished methods 
+[testcase.TC2_CreateEditDeleteWork.EditWork() on instance testcase.TC2_CreateEditDeleteWork@72967906]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method testcase.TC2_CreateEditDeleteWork.DeleteWork() on instance testcase.TC2_CreateEditDeleteWork@72967906 depends on not successfully finished methods 
+[testcase.TC2_CreateEditDeleteWork.EditWork() on instance testcase.TC2_CreateEditDeleteWork@72967906]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DeleteWork -->
+        <test-method signature="LogOut()[pri:0, instance:testcase.TC2_CreateEditDeleteWork@72967906]" started-at="2026-01-21T00:20:56 IST" name="LogOut" finished-at="2026-01-21T00:20:56 IST" depends-on-methods="testcase.TC2_CreateEditDeleteWork.DeleteWork" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method testcase.TC2_CreateEditDeleteWork.LogOut() on instance testcase.TC2_CreateEditDeleteWork@72967906 depends on not successfully finished methods 
+[testcase.TC2_CreateEditDeleteWork.DeleteWork() on instance testcase.TC2_CreateEditDeleteWork@72967906]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method testcase.TC2_CreateEditDeleteWork.LogOut() on instance testcase.TC2_CreateEditDeleteWork@72967906 depends on not successfully finished methods 
+[testcase.TC2_CreateEditDeleteWork.DeleteWork() on instance testcase.TC2_CreateEditDeleteWork@72967906]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LogOut -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcase.TC2_CreateEditDeleteWork@72967906]" started-at="2026-01-21T00:20:56 IST" name="tearDown" finished-at="2026-01-21T00:20:57 IST" duration-ms="238" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcase.TC2_CreateEditDeleteWork -->
+      <class name="testcase.TC1_CreateEditDeleteCustomer">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testcase.TC1_CreateEditDeleteCustomer@1a482e36]" started-at="2026-01-21T00:19:05 IST" name="setup" finished-at="2026-01-21T00:19:10 IST" duration-ms="5450" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[titles are matching]]>
+            </line>
+            <line>
+              <![CDATA[titles are matching]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="objectInitialization()[pri:0, instance:testcase.TC1_CreateEditDeleteCustomer@1a482e36]" started-at="2026-01-21T00:19:10 IST" name="objectInitialization" finished-at="2026-01-21T00:19:10 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectInitialization -->
+        <test-method signature="CreateCustomer()[pri:0, instance:testcase.TC1_CreateEditDeleteCustomer@1a482e36]" started-at="2026-01-21T00:19:10 IST" name="CreateCustomer" finished-at="2026-01-21T00:19:24 IST" duration-ms="13644" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CreateCustomer -->
+        <test-method is-config="true" signature="objectInitialization()[pri:0, instance:testcase.TC1_CreateEditDeleteCustomer@1a482e36]" started-at="2026-01-21T00:19:24 IST" name="objectInitialization" finished-at="2026-01-21T00:19:24 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectInitialization -->
+        <test-method signature="EditCustomer()[pri:0, instance:testcase.TC1_CreateEditDeleteCustomer@1a482e36]" started-at="2026-01-21T00:19:24 IST" name="EditCustomer" finished-at="2026-01-21T00:19:30 IST" depends-on-methods="testcase.TC1_CreateEditDeleteCustomer.CreateCustomer" duration-ms="6165" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EditCustomer -->
+        <test-method is-config="true" signature="objectInitialization()[pri:0, instance:testcase.TC1_CreateEditDeleteCustomer@1a482e36]" started-at="2026-01-21T00:19:30 IST" name="objectInitialization" finished-at="2026-01-21T00:19:30 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectInitialization -->
+        <test-method signature="DeleteCustomer()[pri:0, instance:testcase.TC1_CreateEditDeleteCustomer@1a482e36]" started-at="2026-01-21T00:19:30 IST" name="DeleteCustomer" finished-at="2026-01-21T00:19:36 IST" depends-on-methods="testcase.TC1_CreateEditDeleteCustomer.EditCustomer" duration-ms="5417" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DeleteCustomer -->
+        <test-method is-config="true" signature="objectInitialization()[pri:0, instance:testcase.TC1_CreateEditDeleteCustomer@1a482e36]" started-at="2026-01-21T00:19:36 IST" name="objectInitialization" finished-at="2026-01-21T00:19:36 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectInitialization -->
+        <test-method signature="logOut()[pri:0, instance:testcase.TC1_CreateEditDeleteCustomer@1a482e36]" started-at="2026-01-21T00:19:36 IST" name="logOut" finished-at="2026-01-21T00:19:37 IST" depends-on-methods="testcase.TC1_CreateEditDeleteCustomer.DeleteCustomer" duration-ms="1157" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logOut -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcase.TC1_CreateEditDeleteCustomer@1a482e36]" started-at="2026-01-21T00:19:37 IST" name="tearDown" finished-at="2026-01-21T00:19:38 IST" duration-ms="720" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcase.TC1_CreateEditDeleteCustomer -->
+      <class name="testcase.TC3_CreateEditDeleteLeave">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testcase.TC3_CreateEditDeleteLeave@9597028]" started-at="2026-01-21T00:17:53 IST" name="setup" finished-at="2026-01-21T00:18:02 IST" duration-ms="8370" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[titles are matching]]>
+            </line>
+            <line>
+              <![CDATA[titles are matching]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="objectInitialization()[pri:0, instance:testcase.TC3_CreateEditDeleteLeave@9597028]" started-at="2026-01-21T00:18:02 IST" name="objectInitialization" finished-at="2026-01-21T00:18:02 IST" duration-ms="21" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectInitialization -->
+        <test-method signature="CreateLeave()[pri:0, instance:testcase.TC3_CreateEditDeleteLeave@9597028]" started-at="2026-01-21T00:18:02 IST" name="CreateLeave" finished-at="2026-01-21T00:18:15 IST" duration-ms="13379" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[titles are matching]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- CreateLeave -->
+        <test-method is-config="true" signature="objectInitialization()[pri:0, instance:testcase.TC3_CreateEditDeleteLeave@9597028]" started-at="2026-01-21T00:18:15 IST" name="objectInitialization" finished-at="2026-01-21T00:18:15 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectInitialization -->
+        <test-method signature="EditLeave()[pri:0, instance:testcase.TC3_CreateEditDeleteLeave@9597028]" started-at="2026-01-21T00:18:15 IST" name="EditLeave" finished-at="2026-01-21T00:18:21 IST" depends-on-methods="testcase.TC3_CreateEditDeleteLeave.CreateLeave" duration-ms="5889" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EditLeave -->
+        <test-method is-config="true" signature="objectInitialization()[pri:0, instance:testcase.TC3_CreateEditDeleteLeave@9597028]" started-at="2026-01-21T00:18:21 IST" name="objectInitialization" finished-at="2026-01-21T00:18:21 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectInitialization -->
+        <test-method signature="DeleteLeave()[pri:0, instance:testcase.TC3_CreateEditDeleteLeave@9597028]" started-at="2026-01-21T00:18:21 IST" name="DeleteLeave" finished-at="2026-01-21T00:18:32 IST" depends-on-methods="testcase.TC3_CreateEditDeleteLeave.EditLeave" duration-ms="10877" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DeleteLeave -->
+        <test-method is-config="true" signature="objectInitialization()[pri:0, instance:testcase.TC3_CreateEditDeleteLeave@9597028]" started-at="2026-01-21T00:18:32 IST" name="objectInitialization" finished-at="2026-01-21T00:18:32 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectInitialization -->
+        <test-method signature="LogOut()[pri:0, instance:testcase.TC3_CreateEditDeleteLeave@9597028]" started-at="2026-01-21T00:18:32 IST" name="LogOut" finished-at="2026-01-21T00:18:33 IST" depends-on-methods="testcase.TC3_CreateEditDeleteLeave.DeleteLeave" duration-ms="1128" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LogOut -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcase.TC3_CreateEditDeleteLeave@9597028]" started-at="2026-01-21T00:18:33 IST" name="tearDown" finished-at="2026-01-21T00:18:33 IST" duration-ms="282" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcase.TC3_CreateEditDeleteLeave -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
